@@ -1,1 +1,1 @@
-와우
+[Git commit message convention](https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/)
