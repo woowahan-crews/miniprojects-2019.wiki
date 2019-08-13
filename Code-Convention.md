@@ -10,4 +10,9 @@
 4. Test
    1. <https://dzone.com/articles/7-popular-unit-test-naming>의 **1번** MethodName_StateUnderTest_ExpectedBehavior
       > 무조건!
-5. get.get 금지
+5. HTTP STATUS CODE
+   1. 성공 시 OK, CREATED만 사용
+6. 기타
+   1. 테미테르 법칙 준수
+   2. validation은 Entity, Dto 모두 할 것
+      > validation 로직에 대한 중복 제거는 확실히!
