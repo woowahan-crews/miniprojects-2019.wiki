@@ -7,3 +7,6 @@
 3. DTO
    1. Resquest, Response라는 단어는 이름에 사용 금지
    2. 중첩 클래스 쓰지 맙시다!
+4. Test
+   1. <https://dzone.com/articles/7-popular-unit-test-naming>의 **1번** MethodName_StateUnderTest_ExpectedBehavior
+      > 무조건!
