@@ -10,3 +10,4 @@
 4. Test
    1. <https://dzone.com/articles/7-popular-unit-test-naming>의 **1번** MethodName_StateUnderTest_ExpectedBehavior
       > 무조건!
+5. get.get 금지
